@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Voz">
+  <meta name="theme-color" content="#0a5fd6">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="apple-touch-icon" href="./icon-180.png">
+  <link rel="icon" href="./icon.svg" type="image/svg+xml">
+  <title>Voz Dictate</title>
+  <style>:root{--lightningcss-light:initial;--lightningcss-dark: ;color-scheme:light dark;font-family:-apple-system,system-ui,sans-serif}@media (prefers-color-scheme:dark){:root{--lightningcss-light: ;--lightningcss-dark:initial}}body{min-height:100dvh;padding:env(safe-area-inset-top) 16px env(safe-area-inset-bottom);box-sizing:border-box;flex-direction:column;margin:0;display:flex}#text{white-space:pre-wrap;-webkit-user-select:text;user-select:text;flex:1;padding:16px 0;font-size:1.25rem;line-height:1.5;overflow-y:auto}#text:empty:before{content:"Your transcript appears here.";color:graytext}#status{text-align:center;color:graytext;min-height:2.6em;font-size:.9rem}#status.error{color:#d33}progress{width:100%}.controls{flex-direction:column;align-items:center;gap:12px;padding:12px 0 24px;display:flex}#record{color:#fff;background:#0a84ff;border:0;border-radius:50%;width:80px;height:80px;font-size:2rem}#record.on{background:#ff3b30}#record:disabled{opacity:.35}label{color:#0a84ff;font-size:.95rem}label:has(input:disabled){opacity:.35}input[type=file]{display:none}</style>
+  <script type="module" crossorigin src="./assets/index-D-mES838.js"></script>
+</head>
+<body>
+  <div id="text"></div>
+  <div id="status"></div>
+  <progress id="progress" max="1" value="0" hidden></progress>
+  <div class="controls">
+    <button id="record" disabled aria-label="Record">●</button>
+    <label>or transcribe an audio file <input id="file" type="file" disabled></label>
+  </div>
+</body>
+</html>

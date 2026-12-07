@@ -111,4 +111,8 @@ fileInput.addEventListener("change", async () => {
   if (file) await transcribe(file);
 });
 
+if (import.meta.env.PROD && "serviceWorker" in navigator) {
+  navigator.serviceWorker.register("./sw.js").catch((e) => console.error("Service worker:", e));
+}
+
 load();
